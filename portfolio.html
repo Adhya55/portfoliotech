@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Adhya Patel Portfolio</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f4f8fc;
+            color: #30465c;
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            background-color: #0b2038;
+            padding: 15px 10%;
+            border-bottom: 1px solid #41444a;
+        }
+
+        .brand {
+            font-weight: bold;
+            color: #69e4db;
+            font-size: 15px;
+            white-space: nowrap;
+            margin-right: 20px;
+        }
+
+        nav button {
+            background: none;
+            color: white;
+            border: none;
+            padding: 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        nav button:hover {
+            color: #69e4db;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .hero {
+            background-color: #0b2038;
+
+            background-image:
+                linear-gradient(to right,
+                #0b2038 35%,
+                #0b2038e6 48%,
+                #0b203866 75%,
+                transparent 100%),
+                url("image.jpg.jpg");
+
+            background-size: 100% 100%, 60% auto;
+            background-position: right center;
+            background-repeat: no-repeat;
+
+            color: white;
+            padding: 90px 15%;
+        }
+
+        .tag {
+            color: #006b73;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .hero .tag {
+            color: #69e4db;
+            font-family: monospace;
+        }
+
+        h1 {
+            font-family: "Segoe UI", Arial, sans-serif;
+            font-size: 75px;
+            letter-spacing: -3px;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 500px;
+            margin: 22px 0 28px;
+            color: #e0eef7;
+        }
+
+        .btn {
+            background-color: #69e4db;
+            color: #09223a;
+            border-radius: 5px;
+            padding: 12px 35px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: white;
+        }
+
+        .content {
+            padding: 35px 15% 65px;
+        }
+
+        .hidden {
+            display: none;
+            padding: 40px 15%;
+        }
+
+        .hidden p {
+            max-width: 850px;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #102d4c;
+            font-family: "Segoe UI", Arial, sans-serif;
+            font-size: 40px;
+            letter-spacing: -1.5px;
+            margin: 0 0 25px;
+        }
+
+        h3 {
+            color: #102d4c;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 22px;
+            margin-bottom: 30px;
+        }
+
+        article {
+            background-color: white;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px #0000000d;
+        }
+
+        article button {
+            background: none;
+            color: #006b73;
+            border: none;
+            padding: 0;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        article button:hover {
+            text-decoration: underline;
+        }
+
+        .experience {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid #09888c;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px #0000000d;
+        }
+
+        .experience h3 {
+            color: #102d4c;
+            margin-top: 0;
+        }
+
+        .page-button {
+            background-color: #0b2038;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .page-button:hover {
+            background-color: #006b73;
+        }
+
+        a {
+            color: #006b73;
+        }
+
+        pre {
+            background-color: #0b2038;
+            color: white;
+            padding: 25px;
+            border-radius: 6px;
+            overflow-x: auto;
+            max-width: 100%;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #0b2038;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 25px 15%;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #69e4db;
+            text-decoration: none;
+        }
+
+        @media screen and (max-width: 1000px) {
+
+            nav {
+                justify-content: center;
+                padding: 15px 5%;
+            }
+
+            .brand {
+                width: 100%;
+                text-align: center;
+                margin: 0 0 10px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hidden {
+                padding: 35px 8%;
+            }
+
+            .content {
+                padding: 35px 8%;
+            }
+
+            .hero {
+                padding: 70px 8%;
+            }
+
+            h1 {
+                font-size: 60px;
+            }
+
+        }
+
+        @media screen and (max-width: 650px) {
+
+            .hero {
+                background-image:
+                    linear-gradient(
+                    #0b2038cc,
+                    #0b2038dd),
+                    url("image.jpg.jpg");
+
+                background-size: cover;
+                background-position: center;
+                padding: 65px 7%;
+            }
+
+            h1 {
+                font-size: 45px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hidden {
+                padding: 30px 6%;
+            }
+
+            .hidden p {
+                font-size: 16px;
+            }
+
+            .content {
+                padding: 30px 6%;
+            }
+
+            .experience {
+                padding: 18px;
+            }
+
+            nav button {
+                font-size: 11px;
+                padding: 8px;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+                padding: 25px;
+            }
+
+            pre {
+                font-size: 13px;
+                padding: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <b class="brand">❯ Adhya Patel</b>
+
+            <button onclick="showPage('home')">Home</button>
+
+            <button onclick="showPage('about')">About Me</button>
+
+            <button onclick="showPage('resume')">Resume</button>
+
+            <button onclick="showPage('volunteer')">Volunteer</button>
+
+            <button onclick="showPage('skills')">Technical Skills</button>
+
+            <button onclick="showPage('projects')">IT Projects</button>
+
+            <button onclick="showPage('references')">References</button>
+
+            <button onclick="showPage('contact')">Contact</button>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Home Page -->
+
+        <section id="home">
+
+            <div class="hero">
+
+                <div class="tag">IT SUPPORT & NETWORKING</div>
+
+                <h1>Adhya Patel</h1>
+
+                <p>
+                    I'm a Computer Information Technology student at
+                    Lethbridge Polytechnic seeking an on-site IT support
+                    or networking practicum.
+                </p>
+
+                <p>
+                    At Croma, I helped users set up computers,
+                    troubleshoot technical issues and documented
+                    solutions. My academic experience has also helped
+                    me develop practical skills in networking,
+                    Windows Server and database management.
+                </p>
+
+                <p>
+                    I would welcome the opportunity to contribute
+                    to an IT team, support users and continue
+                    developing my technical skills under the guidance
+                    of experienced professionals.
+                </p>
+
+                <button class="btn" onclick="showPage('about')">
+                    MORE ABOUT ME
+                </button>
+
+            </div>
+
+            <div class="content">
+
+                <h2>Skills & Focus</h2>
+
+                <div class="grid">
+
+                    <article>
+
+                        <h3>IT Support</h3>
+
+                        <p>
+                            I help users set up computers,
+                            troubleshoot software and understand
+                            how to resolve common technical problems.
+                        </p>
+
+                        <button onclick="showPage('resume')">
+                            My experience →
+                        </button>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Networking & Servers</h3>
+
+                        <p>
+                            My lab work covers Windows Server,
+                            shared folders, user permissions
+                            and network connectivity.
+                        </p>
+
+                        <button onclick="showPage('skills')">
+                            Technical skills →
+                        </button>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Web & Databases</h3>
+
+                        <p>
+                            I use PHP and MySQL to build login forms
+                            and design databases for support requests.
+                        </p>
+
+                        <button onclick="showPage('projects')">
+                            View projects →
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About Me -->
+
+        <section id="about" class="hidden">
+
+            <div class="tag">About Me</div>
+
+            <h2>Get to Know Me</h2>
+
+            <div class="experience">
+
+                <p>
+                    Hello! My name is Adhya Patel. I am a Computer
+                    Information Technology student at Lethbridge
+                    Polytechnic. I am interested in networking,
+                    IT support, programming and system administration.
+                </p>
+
+                <p>
+                    I enjoy solving technical problems and helping
+                    people understand technology. Outside of my
+                    studies, I enjoy travelling and exploring
+                    adventurous places. I also enjoy learning
+                    new things and taking on challenges.
+                </p>
+
+            </div>
+
+            <div class="tag">Personal Mission</div>
+
+            <h2>Make IT Support Easy to Follow</h2>
+
+            <div class="experience">
+
+                <p>
+                    My mission is to become a network support
+                    technician who listens carefully, investigates
+                    technical problems and explains solutions in
+                    words that users can understand.
+                </p>
+
+                <p>
+                    I want to provide reliable technical support
+                    and maintain clear documentation so that other
+                    technicians can continue the work when needed.
+                </p>
+
+                <p>
+                    My next step is to build confidence troubleshooting
+                    connectivity issues on a live network under the
+                    guidance of an experienced technician.
+                </p>
+
+                <h3>Career and Personal Development</h3>
+
+                <p>
+                    I chose this career goal because I am comfortable
+                    guiding users through computer setup, but I need
+                    more practical experience diagnosing network faults.
+                    During my practicum, I plan to review one connectivity
+                    issue each week with a technician and record what
+                    I would try next time.
+                </p>
+
+            </div>
+
+            <div class="tag">Education</div>
+
+            <h2>My Educational Journey</h2>
+
+            <div class="experience">
+
+                <h3>Lethbridge Polytechnic</h3>
+
+                <p>
+                    <b>Computer Information Technology Diploma</b>
+                    <br>
+                    Lethbridge, Alberta
+                    <br>
+                    Expected Completion 2027
+                </p>
+
+                <p>
+                    My program has helped me develop practical
+                    knowledge in computer networking, programming,
+                    web development, database management and
+                    server administration.
+                </p>
+
+                <p>
+                    <b>Why I included my education</b>
+                    <br>
+                    My coursework shows how I am preparing for
+                    a career in IT through practical labs,
+                    assignments and team projects.
+                </p>
+
+                <p>
+                    <b>Critical Thinking and Problem Solving</b>
+                    <br>
+                    During my networking and server labs, I learned
+                    to examine configuration settings, identify
+                    possible causes of problems and test solutions.
+                </p>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+
+        </section>
+
+        <!-- Resume -->
+
+        <section id="resume" class="hidden">
+
+            <div class="tag">Professional Experience</div>
+
+            <h2>My Resume</h2>
+
+            <div class="experience">
+
+                <h3>Education, Experience and Qualifications</h3>
+
+                <p>
+                    My resume includes my educational background,
+                    technical skills, previous employment and
+                    practical experience in IT support and
+                    customer service.
+                </p>
+
+                <p>
+                    <b>Why I included my resume</b>
+                    <br>
+                    I included my resume to demonstrate how my
+                    technical education and previous work experience
+                    have prepared me for an IT support or networking
+                    practicum.
+                </p>
+
+                <p>
+                    <b>Communication</b>
+                    <br>
+                    While working at Croma, I assisted users with
+                    computer setup and explained technical solutions.
+                    I also maintained records of support requests
+                    and their resolutions.
+                </p>
+
+                <p>
+                    <b>Teamwork and Collaboration</b>
+                    <br>
+                    My experience supervising and training employees
+                    at Noodle Box helped me develop leadership,
+                    organization and teamwork skills.
+                </p>
+
+                <p>
+                    <b>Career and Personal Development</b>
+                    <br>
+                    My experience in technical support and customer
+                    service has helped me identify the skills I can
+                    bring to an IT department and the areas I want
+                    to improve during my practicum.
+                </p>
+
+                <a href="adhya.pdf.pdf" target="_blank"
+                   rel="noopener">
+                    View My Resume
+                </a>
+
+                <br><br>
+
+                <a href="adhya.pdf.pdf"
+                   download="Adhya-Patel-Resume.pdf"
+                   class="page-button">
+
+                    Download My Resume
+
+                </a>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+        </section>
+
+        <section id="volunteer" class="hidden">
+
+    <div class="tag">Community Involvement</div>
+
+    <h2>Volunteer Experience</h2>
+
+        <p><b>Friends and Family | Unpaid Assistance</b></p>
+
+        <p>
+            I have assisted friends and family members
+            with everyday technical problems, including
+            software installation, computer setup,
+            Wi-Fi connectivity and basic troubleshooting.
+            I also helped them understand how to resolve
+            similar problems independently.
+        </p>
+
+        <h3>Why I Included This Experience</h3>
+
+        <p>
+            This experience allowed me to apply my
+            technical knowledge outside the classroom
+            while helping others become more comfortable
+            using technology.
+        </p>
+
+        <h3>Core Competencies Demonstrated</h3>
+
+        <p>
+            <b>Communication</b>
+            <br>
+            I explained technical problems in simple
+            language so that people with limited
+            technical knowledge could understand
+            the solutions.
+        </p>
+
+        <p>
+            <b>Problem Solving</b>
+            <br>
+            I identified technical problems, checked
+            possible causes and worked towards
+            practical solutions.
+        </p>
+
+        <p>
+            <b>Career and Personal Development</b>
+            <br>
+            Helping others allowed me to develop
+            patience, confidence and practical
+            troubleshooting skills that are important
+            for my future career in IT support.
+        </p>
+
+    </div>
+
+    <button class="page-button" onclick="showPage('home')">
+        HOME
+    </button>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+
+
+</section>
+
+        <!-- Technical Skills -->
+
+        <section id="skills" class="hidden">
+
+            <div class="tag">Technical Knowledge</div>
+
+            <h2>Technical Skills</h2>
+
+            <div class="grid">
+
+                <article>
+
+                    <h3>Programming</h3>
+
+                    <ul>
+                        <li>C++</li>
+                        <li>C#</li>
+                        <li>Java</li>
+                        <li>PHP</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <h3>Web Development</h3>
+
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>MySQL</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <h3>Networking</h3>
+
+                    <ul>
+                        <li>IP Addressing</li>
+                        <li>Routing and Switching</li>
+                        <li>Network Troubleshooting</li>
+                        <li>VPN Configuration</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <h3>Server Administration</h3>
+
+                    <ul>
+                        <li>Windows Server</li>
+                        <li>Active Directory</li>
+                        <li>Hyper-V</li>
+                        <li>NTFS Permissions</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <h3>Database Management</h3>
+
+                    <ul>
+                        <li>MySQL</li>
+                        <li>SQL Queries</li>
+                        <li>Database Design</li>
+                        <li>ER Diagrams</li>
+                    </ul>
+
+                </article>
+
+                <article>
+
+                    <h3>IT Support</h3>
+
+                    <ul>
+                        <li>Computer Setup</li>
+                        <li>Software Installation</li>
+                        <li>Hardware Troubleshooting</li>
+                        <li>Windows Updates</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>Why I Included These Skills</h3>
+
+                <p>
+                    I selected these technical skills because
+                    they are directly related to my career goals
+                    in IT support, networking and system administration.
+                </p>
+
+                <p>
+                    <b>Problem Solving</b>
+                    <br>
+                    During my networking and server labs, I worked
+                    with shared folders, user accounts and permissions.
+                    These activities helped me understand how incorrect
+                    configurations can prevent users from accessing
+                    network resources.
+                </p>
+
+                <p>
+                    <b>Critical Thinking</b>
+                    <br>
+                    When troubleshooting a technical problem, I
+                    consider possible causes and check individual
+                    settings before making changes. For example,
+                    if a user can open a shared file but cannot
+                    edit it, I would check their access permissions.
+                </p>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+
+        </section>
+
+        
+
+        <section id="projects" class="hidden">
+
+            <div class="tag">Academic Projects</div>
+
+            <h2>IT Projects</h2>
+
+            <div class="experience">
+
+                <h3>Help Desk Request System</h3>
+
+                <p>
+                    Our team designed a system that allows customers
+                    to report bugs and submit feature requests.
+                    The proposed system helps support staff manage
+                    customer requests, assign developers and
+                    maintain ticket history.
+                </p>
+
+                <div class="grid">
+
+                    <article>
+
+                        <h3>Customer & Project</h3>
+
+                        <p>
+                            Customers report technical problems
+                            related to their projects.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Ticket & Developer</h3>
+
+                        <p>
+                            Each ticket is connected to a project
+                            and can be assigned to a developer.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>Audit Log</h3>
+
+                        <p>
+                            The proposed system records changes
+                            made to tickets and maintains
+                            activity history.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <h3>My Contribution</h3>
+
+                <p>
+                    I worked on describing the relationships
+                    between different entities in the proposed
+                    database. I explained how one project can
+                    have multiple tickets and how each ticket
+                    connects to a project.
+                </p>
+
+                <h3>Why I Selected This Project</h3>
+
+                <p>
+                    I selected this project because it relates
+                    directly to my interest in IT support.
+                    It helped me understand how a help desk
+                    organizes customer requests and tracks
+                    technical problems from submission to resolution.
+                </p>
+
+                <h3>Core Competencies Demonstrated</h3>
+
+                <p>
+                    <b>Teamwork and Collaboration</b>
+                    <br>
+                    I worked with my teammates to describe
+                    the proposed system and explain how the
+                    database entities relate to one another.
+                </p>
+
+                <p>
+                    <b>Communication</b>
+                    <br>
+                    I explained technical database relationships
+                    using simple descriptions so that other team
+                    members could understand how the system
+                    would organize customer requests.
+                </p>
+
+                <p>
+                    <b>Critical Thinking</b>
+                    <br>
+                    I considered how customers, projects and
+                    tickets should be connected so that support
+                    staff could find the correct information
+                    without repeating project details.
+                </p>
+
+                <h3>What I Learned</h3>
+
+                <p>
+                    This project helped me understand the
+                    importance of database relationships,
+                    teamwork and clear technical documentation.
+                    I also learned how planning a system before
+                    development can help identify missing
+                    requirements.
+                </p>
+
+            </div>
+
+          
+
+            <div class="tag">Programming · CIT2265</div>
+
+            <h2>Checking a User's Login</h2>
+
+            <div class="experience">
+
+                <h3>PHP and MySQL Login System</h3>
+
+                <p>
+                    For my web programming assignment, I needed
+                    to check a username and password before
+                    allowing the user to open a protected page.
+                    This sample demonstrates how I handled a
+                    login request using PHP and MySQL.
+                </p>
+
+                <p>
+                    <b>Technologies Used</b>
+                    <br>
+                    PHP, MySQL, HTML and PHP Sessions
+                </p>
+
+                <h3>Programming Work Sample</h3>
+
+<pre><code>&lt;?php
+
+session_start();
+
+include "database.php";
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+
+    $username = $_POST["username"] ?? "";
+    $password = $_POST["psw"] ?? "";
+
+    $stmt = $conn-&gt;prepare(
+        "SELECT id, username, password, background
+         FROM users WHERE username = ?"
+    );
+
+    $stmt-&gt;bind_param("s", $username);
+
+    $stmt-&gt;execute();
+
+    $result = $stmt-&gt;get_result();
+
+    $row = $result-&gt;fetch_assoc();
+
+    if ($row &amp;&amp; password_verify(
+        $password, $row["password"])) {
+
+        session_regenerate_id(true);
+
+        $_SESSION["id"] = $row["id"];
+
+        $_SESSION["username"] = $row["username"];
+
+        $_SESSION["background"] = $row["background"];
+
+        header("Location: protectpages.php");
+
+        exit();
+
+    }
+
+    $hello = "Invalid username or password.";
+
+}
+
+?&gt;</code></pre>
+
+                <h3>Why I Selected This Work</h3>
+
+                <p>
+                    I selected this assignment because it
+                    demonstrates my ability to connect a website
+                    to a database, process user input and manage
+                    login sessions. It also shows how programming
+                    can be used to control access to information.
+                </p>
+
+                <h3>Core Competencies Demonstrated</h3>
+
+                <p>
+                    <b>Problem Solving</b>
+                    <br>
+                    I used PHP to retrieve the user's information
+                    from the database and verify their password
+                    before allowing access to the protected page.
+                </p>
+
+                <p>
+                    <b>Critical Thinking</b>
+                    <br>
+                    I used prepared statements and password
+                    verification to handle login information.
+                    I also used the same error message for an
+                    incorrect username or password so that the
+                    system does not reveal which accounts exist.
+                </p>
+
+                <p>
+                    <b>What I Learned</b>
+                    <br>
+                    This assignment helped me understand database
+                    connections, password verification and session
+                    management. I also learned why user input
+                    needs to be handled carefully when developing
+                    a website.
+                </p>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+
+        </section>
+
+        <!-- References -->
+
+        <section id="references" class="hidden">
+
+            <div class="tag">Professional References</div>
+
+            <h2>References and Accolades</h2>
+
+            <div class="experience">
+
+                <h3>Meet Patel</h3>
+
+                <p><b>IT Support Expert | Mentor</b></p>
+
+                <p>
+                    Adhya is a motivated and hardworking individual
+                    with a genuine interest in IT support and networking.
+                    As his mentor, I have appreciated his willingness
+                    to learn, ask questions and improve his technical
+                    skills. He approaches problems with patience and
+                    takes the time to understand how things work.
+                    His positive attitude, dedication and eagerness
+                    to learn will help him grow into a skilled and
+                    reliable IT professional.
+                </p>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>Aaryn Hogan</h3>
+
+                <p><b>Systems Project | Team Member</b></p>
+
+                <p>
+                    Adhya is a smart and dedicated professional.
+                    He has done excellent work on our Systems Project,
+                    is full of great ideas, and goes the extra mile
+                    to perfect even the smallest details. His
+                    contribution to the team has been invaluable.
+                    He has a thorough understanding of the technical
+                    and business details of the project, always takes
+                    initiative, and I have enjoyed working with him.
+                </p>
+
+            </div>
+
+            
+
+            <div class="experience">
+
+                    <h3>Viren Pitawa</h3>
+
+    <p><b>Employer | Professional Reference</b></p>
+
+    <p>
+        Adhya is a reliable and hardworking individual who
+        consistently demonstrates a positive attitude and
+        a strong work ethic. During his time working with me,
+        he has shown excellent communication, teamwork and
+        problem-solving skills. He handles responsibilities
+        efficiently, adapts well to challenging situations
+        and remains calm under pressure. His willingness to
+        learn, attention to detail and commitment to his work
+        make him a valuable member of any team. I am confident
+        that he will bring the same dedication and professionalism
+        to his future career in IT.
+    </p>
+
+</div>
+
+            <div class="experience">
+
+                <h3>Why I Included These References</h3>
+
+                <p>
+                    I included these references to provide feedback
+                    from people who have observed my learning,
+                    technical interests and contributions to
+                    team projects.
+                </p>
+
+                <p>
+                    <b>Teamwork and Collaboration</b>
+                    <br>
+                    Aaryn's feedback highlights my contribution
+                    to our Systems Project, my willingness to
+                    take initiative and my attention to detail.
+                </p>
+
+                <p>
+                    <b>Career and Personal Development</b>
+                    <br>
+                    Meet's feedback highlights my willingness
+                    to ask questions, learn from others and
+                    continue improving my technical knowledge.
+                </p>
+                <p>
+         <b>Communication and Teamwork</b>
+             <br>
+                 Viren's feedback highlights my ability to communicate
+                 effectively, work with others, manage responsibilities
+                 and remain calm under pressure. These skills are
+                 important when supporting users and resolving technical
+                 problems in an IT environment.
+</p>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('contact')">
+                CONTACT ME
+            </button>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+
+        </section>
+
+        
+
+        <section id="contact" class="hidden">
+
+            <div class="tag">Get in Touch</div>
+
+            <h2>Contact Me</h2>
+
+            <div class="experience">
+
+                <h3>Adhya Patel</h3>
+
+                <p>
+                    <b>Email:</b>
+
+                    <a href="mailto:adhypatel55@gmail.com">
+                        adhypatel55@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <b>Location:</b>
+                    Lethbridge, Alberta, Canada
+                </p>
+
+                <p>
+                    I am interested in practicum opportunities
+                    related to IT support, networking and
+                    system administration.
+                </p>
+
+                <p>
+                    If you would like to learn more about my
+                    education, projects or work experience,
+                    please feel free to contact me.
+                </p>
+
+            </div>
+
+            <button class="page-button" onclick="showPage('home')">
+                HOME
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <span>© 2026 Adhya Patel</span>
+
+        <a href="mailto:adhypatel55@gmail.com">
+            adhypatel55@gmail.com
+        </a>
+
+        <span>Lethbridge, Alberta</span>
+
+    </footer>
+
+    <!-- JavaScript for Page Navigation -->
+
+    <script>
+
+        function showPage(name) {
+
+            let pages = document.querySelectorAll("main section");
+
+            for (let i = 0; i < pages.length; i++) {
+
+                pages[i].style.display = "none";
+
+            }
+
+            document.getElementById(name).style.display = "block";
+
+            window.scrollTo(0, 0);
+
+        }
+
+        showPage("home");
+
+    </script>
+
+</body>
+
+</html>
